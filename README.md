@@ -1,22 +1,31 @@
-## A.J. Im
+# Adrien Joon-Ha Im
 
-Data Science & AI @ Leiden University 🇳🇱  
-Biomedical Engineering Minor @ TU Delft
+🇨🇭 Bern, Switzerland
 
+**MSc Biomedical Engineering** · University of Bern  
+Image-Guided Therapy
 
-[🌐 Personal Website](https://joonhaim.github.io)  |  [🔗 LinkedIn](https://www.linkedin.com/in/aj-im)
+**Program Management Intern** · Lonza
 
-### 🔍 Interests
-- Biomedical Engineering · Surgical Visualization · AR/VR in Surgery · AI in Medical Imaging  
+BSc Data Science & Artificial Intelligence · Leiden University  
+Minor Biomedical Engineering · TU Delft
 
-### 🚀 Featured Projects
-- **[EduPace](https://github.com/joonhaim/edupace)** - TU Delft Minor Project - External Pacemaker Simulator
-- **[Swiss Hospital Insights](https://joonhaim.github.io/ch_hospital.html)** - Interactive dashboard on hospital case volumes across Switzerland
-- **[Cognition & Computation](https://github.com/joonhaim/Cognition-and-Computation)** — cognitive models & experiments  
+[Website](https://joonhaim.github.io) · [LinkedIn](https://www.linkedin.com/in/aj-im) · [Hugging Face](https://huggingface.co/joonhaim)
 
-### 🛠 Tech Stack
-**Languages:** Python · Java · R · SQL  
-**ML/DS:** PyTorch · scikit-learn · Jupyter  
-**Web/Tools:** HTML/CSS · Git
+### Research Interests
 
-*Last updated: Apr 2026*
+Surgical Computer Vision · Image-Guided Therapy · Medical Imaging · AR/XR in Surgery · Medical Simulation
+
+### Featured Projects
+
+- **[Active Vision for Surgical Instrument Recognition](https://joonhaim.github.io/projects/bsc-thesis/)** — Adaptive multi-view computer vision for surgical instrument recognition. [Dataset](https://huggingface.co/datasets/joonhaim/surgical-tool-recognition-full-multiview)
+- **[EduPace](https://github.com/joonhaim/edupace)** — Interactive external pacemaker training simulator developed at TU Delft.
+- **[Swiss Hospital Insights](https://joonhaim.github.io/projects/swiss-hospital-insights/)** — Interactive exploration of hospital procedure volumes across Switzerland.
+- **[Cognition & Computation](https://github.com/joonhaim/Cognition-and-Computation)** — Computational models and experiments in cognitive science.
+
+### Technologies
+
+**Languages** · Python, Java, R, SQL  
+**Machine Learning** · PyTorch, scikit-learn, OpenCV  
+**Data & Automation** · Jupyter, Power BI, Power Automate  
+**Development** · Git, HTML/CSS, WebSerial
